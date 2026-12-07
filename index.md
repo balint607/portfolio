@@ -5,6 +5,4 @@ title: Home
 
 ## About me
 
-[A sentence or two about what you study and what you like working on.] [One more
-sentence about what you are looking for: an internship, a research group, a team
-to build things with.]
+I'm a Mechanical Engineering student at Cornell University with a strong interest in aerospace, propulsion, and mechanical design. I enjoy taking engineering projects from initial concepts through design, analysis, manufacturing, and testing. I'm currently seeking a Summer 2027 internship where I can contribute to challenging engineering projects while further developing my technical and hands-on skills.
