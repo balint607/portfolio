@@ -14,6 +14,9 @@ The objective of this project is to investigate the thermodynamic and engineerin
 
 Using refrigerant-specific thermodynamic property tables and steady-state energy balances, the performance of the R-1234yf vapor-compression refrigeration cycle is determined and compared against the original R-134a system. Particular attention is given to refrigerant mass flow rate, compressor displacement, compressor power consumption, coefficient of performance, and condenser heat rejection.
 
-The results are used to determine what component modifications may be necessary to maintain equivalent cooling performance following the refrigerant conversion.
+The results are used to determine what 
+component modifications may be necessary to maintain equivalent cooling performance following the refrigerant conversion.
 
-
+**2. System description and design requirements**
+The automotive air-conditioning system operates using a conventional vapor-compression refrigeration cycle consisting of four primary components: a compressor, condenser, expansion valve, and evaporator.
+    
